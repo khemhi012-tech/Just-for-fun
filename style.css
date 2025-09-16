@@ -1,0 +1,36 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    background: linear-gradient(black, #333333); 
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed
+}
+
+#h1{
+  text-align: center;
+  font-family: fantasy;
+  color: rosybrown;
+  font-size: 40px
+}
+#img1{
+  border:0px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px pink, 0 0 20px pink, 0 0 40px pink;
+  margin-left: 10px
+}
+.container{
+  display: flex;
+  align-items: center;
+  gap: 20px
+  
+}
+.rubik-mono-one-regular {
+  font-family: "Rubik Mono One", monospace;
+  font-weight: 400;
+  color:#ff8ade;
+  margin-left: 20px
+}
